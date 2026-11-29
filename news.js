@@ -1,6 +1,6 @@
 /* Updated daily by GitHub Actions (.github/workflows/daily-sync.yml) */
 window.NEWS_DATA = {
-  "updated": "28 Nov 2026, 01:50 PM IST",
+  "updated": "29 Nov 2026, 01:22 PM IST",
   "source": "Google News RSS",
   "query": "Sundargarh OR Rourkela Odisha when:7d",
   "items": [
@@ -17,40 +17,40 @@ window.NEWS_DATA = {
       "date": "23 Nov 2026, 02:44 PM"
     },
     {
+      "title": "NIT Rourkela Cutoff 2026 (Out): Check JEE Main Round & Year-Wise Cutoff Trends - Shiksha.com",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNck4xaUdNWWFWT0xsNVoxTDhqV1pBd0t5cDBPUm1ia2hOQmk1Y3h6My1VT3MyS2x5d2ZpMlk3Nld6TnRvSm5GOUFtTUhXV2ZaY1I3WnYxek9wbmtCbWEwWDhWUHhZbXRmVFlNT01VeG1SbWRmNGg5aFdQZUQta2MzVGVZNzVKejlEZ1hxaUswLWZabkRYZ3VUZQ?oc=5",
+      "source": "Shiksha.com",
+      "date": "26 Nov 2026, 01:30 PM"
+    },
+    {
+      "title": "Rourkela Airport expansion may affect 1,500 houses, residents express concern - Industry Odisha",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOb3EtYTlrMkxsTzZtLUdjbXA4RjdLVzE4OVVyamtQM0N1NER5T2k3bU5lV05JODdGaEZUV214clEzdW9kYmRoQUNNYU5vWXZuQ0V0cFZ6cnR4TDZhNnJnOGR0ZjlCUFA4RFdhMEwxc0RQUGFseTRmTUh4bXV6MkJXSE5ad0ZSSzJ1TzVabzE4dlduX0dlZmZLbGRjTm9veGhTTWlXb0p5RWFad1NNRmpYcS1YWUJKMVk?oc=5",
+      "source": "Industry Odisha",
+      "date": "29 Nov 2026, 03:30 AM"
+    },
+    {
+      "title": "Rourkela police bust fly ash transport racket, seize 21 trucks - The Times of India",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQak9jMTVyMTVPazRlcFk3M01rZHp0eUJPRXZBMUdWekU5dnpHYjBNbkRhWTBnWkxTS3VQQThyM1VHampZbDBYeXFESW95Tm52N0FQZzktMzFGZkJJOHZtRW9hRXo1ZFdOSXMxSXhBRjNKdmlWN1g0TTNOMFJDNTB2Q3pSU21WWXBFeklBY1RvczJOSUlyYzkySEdVTWlNQXpYaGxKaDZmQ0NWX2NDb1dkd3FnYmJSem1CdDN6ZThBREpYU2EyblFiSm1XaEM2VVhVQjViNm5n0gHcAUFVX3lxTE5oOEpha3hkRHM5eGR5WWdpX0NnelVVcENsR0V6S3lSVzdkNExpQmZFQmRMQ2YzR2lvTldRZmNYVFVNc29JMGxVX0wzemprZVoyMDlIYU9pTC1ObEpwdkJXd2o5dmxNNXJIMTF2MkJIeUI1dEU4OGRXc3VsQVl3SUFZQkctOFgyRENFSXVXYTc2OV9ZQ2tlb3ZMSEhOLTdFX2ZCbExPQkNoZW4yUEp5dHhJTmFwbGdSYXdmbGtLekdmN2tSOGdBV05KRXlwc0ZROFkwRzZmQnJFSHZSUDU?oc=5",
+      "source": "The Times of India",
+      "date": "29 Nov 2026, 01:43 AM"
+    },
+    {
       "title": "Odisha: Sundargarh cops bust fly ash racket, 21 trucks held - The New Indian Express",
       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOUWxSLThYdUpYR3FFQzIwa1FQVXNiajdCcm5fMDFuU0FKMTVXa01GM1Z2bnNpOFYxZjNGc0RRSWJCLXNZRHpEdHBtWjlyWW1yVFVLSVlrejNKeVIwMXhpQ250cnlDZDN3NHVDQlh1bjVEUkltNEE3QjdOeXdwb1pSYWllQ19JOGZzQXNfaVBUZlR0bkRhZ2FLaGVHSXMyaWRFZHdVb1pZN08tcEJ4ZVJGdnVlM1dISnfSAcQBQVVfeXFMTXF1dzJ2WnowS3JnVFBBUDlrNkJRamZwTENzY3k4UmVhbFJ6OXZxc1hjSUVYNHdQN1NTWkZ6NDZyVVNiZVJCcUZ5czhwN0dkbDRvbFBlcmFVRlc0aUpaNi1DZVZzRVhKU1NfRldoYkpvVzFuU1RzZmdLaWtER0tKTTNwZ1htcnljQmlrc1ptdDdtRUhURUM1SkFna1hSWUVxUU5JaDlKNFF3QlVRUUs4UHM1Qk5OOVpVX1NUN1JoM1c5VWNrQw?oc=5",
       "source": "The New Indian Express",
       "date": "28 Nov 2026, 08:53 AM"
     },
     {
+      "title": "Fly ash transport racket busted in Sundargarh, 4 held - The Times of India",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQZ1RmLVRKQU5vNU1zMzRSNnlpY0Q2T2xhXzNnVmY4V2kzWmdEZGU3U2lIMGtDOTVUVDFuQzdzdG1KTjlRazNkcmF5bVAtYmttYVhYU1RMUzJMQlo2YzFmWG5DSTBlQ1BKS0l6dE55OW5FQzNJWkdqMmFIWGJsRGl4QWx4R1BJLUJoMWU5YjBCUTNDQS1GMG9iTWY2VzF2UHBYLUljazVaV2FBUXNabmVmNjZEbHozU3M1UFZYNHdXaUVFWnR2NEJLcHBzZ9IB0AFBVV95cUxQOEI1dDdWaXVLaHBrVFl0dGRmOWlfZWttd0RtMERDT0lqblA1Rzk1NGJqeFRZaFA1LUpLY2RoXzFQdFYtcXhGZ2o0eGsyQjl5VmhTbDl0T0dJekwtY1N3c09jVXdEVktpZ29BVWlFWVJVSV9rd1Z3aUtNWFZwczNBZXBNaVpzdUdheU4zSW9yR1FiYW5mbldOMm9seE00ZUphUVduRGNkNHhwVHpXU1FrUC1fc0x3UlpiMFBsQXhzd0hZektjVGE3TXhfRkNqOXY1?oc=5",
+      "source": "The Times of India",
+      "date": "28 Nov 2026, 12:47 PM"
+    },
+    {
       "title": "Odisha: Mentally ill man tied to tree, assaulted on CHC premises - The New Indian Express",
       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOY09ELVJabnRKQ09vVUFSZkRoWGNiMVg5LTVzemM0bW03NG5kRU5iMG5RM0ZBVS1sNFdKNFlwNHBXM2ZOZzg3QWJ1MFhwOVRxTkg2bzBEcmR5SVNhRFpmYUo4bDUyM0hua2RveHQ5NU9lZzVxeHQ0SGlRay1oSjJWX3JzSnh2NGlRR1BBOHNnV0FWOC1wMEE3T1E1eF9IOUdmVHFDRTU2NmJyWWhSZno2VGR6X0NoeWZnSkFPek5n0gHLAUFVX3lxTE1OWGs1ZDVGM29KY0R4bjNyeXlYeHlnVmx0TFh5M2gzNDhLSHJoTnY0ZnAyeWdvSkhyYVVlZ2NncmNHeTBQOHZ0eFMtcm1HZDZYU0t1bFNaRU9lWV9CQThBcVBVN3VXQjlLV2hDUzJaYVZDM0I0ZnZZSkVETl9HNHlneW9PMm1zajRVYlQ1XzN6VE93czFZaXE4Ml9QQ2pZQWRCa0lfaUw1NTJHVDVYQXRIcWNSTmtQTHVKX1RQblRfWUhrdkJuQm5RT0U0?oc=5",
       "source": "The New Indian Express",
-      "date": "26 Nov 2026, 07:45 AM"
-    },
-    {
-      "title": "Odisha woman forest guard driving elephant away from village trampled to death - The New Indian Express",
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOb2loVk81eV9EMzN3TldlM2RSVXNNSVc2MVNWUnNTSURzUEpFbGJsRGxZRjV0UU5ZUXgxdHdUZjRqdDRFb0RsWHlqOEhJVkY4SlNBUFYtdU0tbnNnM2xwVzJuVHozNnFOaloxSEpSNXBsZkFXaGwzTUdnRGRHNmgxZkpwTDBjXzVVTTNJTzB1MEV1LXVYN3Nvdkl5bnUxR2NMc01VbjBJN3FhaWNnam5hd0VqQzBPY3p4RHcwTXJLTGwwTG5xTDI1eVlPdFlmUF9OM21V0gHgAUFVX3lxTE9XY2lMSVpMTUR1aUNVd29lbndSV1otQlhpM1o4SW9sVmk4d1dJVkE2NGtXUDljLTdndW9oYTZlQ2NOWEtGeW1oTW5xSmtNUnRzUS1xMl9OdU9KeDZ3MGdheVV1TmIwTkZYRjhFOWVEY1I2b0xHQVlITjFGZHdkeXlqLXhacVY0cDUxd01Ea2haU3RPcGpXZDhRMFUxUmE3Tm5RQm9sX19hWVQtYnQ2MjdsYVh2bGZIaGZyQXZidUtLNjA3bWR6cmF5T3lnZUVmeWs3dmF6VGl6NFpHTkhDaGsz?oc=5",
-      "source": "The New Indian Express",
-      "date": "28 Nov 2026, 08:23 AM"
-    },
-    {
-      "title": "Odisha: Single window panel clears 19 projects worth Rs 3,810 cr, tourism attracts Rs 607 cr - The New Indian Express",
-      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOVGIyWDl1UEZURVlPODExZnQ1bERuYnoySy1tb3Jxam1zZDhKTTNERUtRMVl6SlRsRGY5ZjRiYVR2UUFvSHcwTmQxb0VCdEpad3ozRlF5M0thTVNqOEpGNkw1a1hGZFhFSjNSR240bUJodVJtUVFiQV9ycHRlSWVIdlRyWllKYTlkQ1BnbXhfbl9OOFd1ei1IeUpTcmJUT3dkUmxxWlZ6eTd5YXpheVFkb2FGOUtIbkI3QVNXZ3lyZHV4RWZ0WVdvVkY2cFAtMlV2UjRaOUt1NTZJaTczWUMyblVR0gHvAUFVX3lxTE1OeU1OQlRZT3NuajhFWUJES2ZDb0F1MkwweWZSVFk3M3NiSnZ0N3k2ZzBvV05CQlFZWVowdUZnUjNfc25XSXpOZlhQOHJWTW5IRUVlZVlBZkhKczR6Vmw1cDB3SlRIZUpqRG1vRDJQRkk0Y2dtLTdyU2VRUHM1a2M2RUNHUUdMM2EzQmRBVEh2Y2I3VWQ1WTQwT21ybjY3dlZLNjFvdENZcXZDTmlCQXhGYXJncjNnNXp3S240Yl9zMWZEM0tsenVOTHBCRFpFRlR0Qmg0ME5KMnpRakhOOTJlZkpKcHJpOVpnYUNZdzBz?oc=5",
-      "source": "The New Indian Express",
-      "date": "27 Nov 2026, 10:47 AM"
-    },
-    {
-      "title": "Mentally ill Odisha youth ‘tied to tree, beaten’ at Sundargarh hospital - Odisha TV",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZk54RUtEcWpIUTFkNUltQzlrS0ZhVS1DcmZpS21CbFYxdmpvUXVjaGlwYnFvLWJCU0piakVrcjh2Z1NnWkJOUmluaDN3aW5tVGJCeEFuN2JTa09RQmFTeHVRMEhKd0hrTzc1Z1pUM1BubzExbGNJdUdNbXpSektwOGlmVTdOWnNRX081SlplS2tpSmwyNVU0YlEtbFJFeTV3NHVoSWROQdIBrAFBVV95cUxNQmdtZ3ZmVWd4ajhpdVJsRHBzbGxDM0MtNDFubW5JYVJsUzRJMUVOOUxnZGlpamIwYUNCekQ0TlJuSE5NeVdnQVFfQVhoLWtCdW9McFhGR0lXY0FpZTVpR291VlBRcXBQVHVxQUNybVhPV3BlUWlNV05HV1JrOUJXQlh4eEJTTkNjU09wbUdqazZOMHVHYlcwN0lxak1ZdDhqZG1iNl9JLWF0RjVy?oc=5",
-      "source": "Odisha TV",
-      "date": "26 Nov 2026, 03:37 PM"
-    },
-    {
-      "title": "Female Forest Guard Killed In Elephant Attack At Odisha’s Sundargarh - Odisha Bytes",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPOVl0RW45ekJnUGxFbTl5a0NzZjZGQ0dkSUREaHRzRWxsUE5zbHpxY090c2JQTl94R2wySXBmZWNMdkh1R2xxTEFaNndNZ3ZIdGxRQW9YLTNDYldTNnBhQTRRbkxaX1lCS2tVc1ZNS0ZlbVdMc1FKOTRkZ2d5aE5UUGlNUnd3TUctZTg3cXBnQmhBMW81aTdZ0gGcAUFVX3lxTE83ZmJ0aVRyQ1Y1bjJtbDQ5RDY5MzBxeE1RUWdFa0piamI5MjRvMkw3ZEo1QjZNTFRJU2o2aWdPeUJGS1JoRVlCWTdYMW1YU3lHS3AzUlU0YncwaEdISnZpZVRhYkJiZDBYckQybkh2US10a2g1TEJERmhveUItalNGcEdxR3NGSjVmQUhwNlZDME1id0l5T0M4dVFhVg?oc=5",
-      "source": "Odisha Bytes",
-      "date": "27 Nov 2026, 07:55 PM"
+      "date": "26 Nov 2026, 08:43 AM"
     }
   ]
 };
