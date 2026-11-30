@@ -1,14 +1,14 @@
 /* Updated daily by GitHub Actions (.github/workflows/daily-sync.yml) */
 window.NEWS_DATA = {
-  "updated": "29 Nov 2026, 01:22 PM IST",
+  "updated": "30 Nov 2026, 02:24 PM IST",
   "source": "Google News RSS",
   "query": "Sundargarh OR Rourkela Odisha when:7d",
   "items": [
     {
-      "title": "Parrot fear keeps farmers away from sunflower cultivation in Odisha's Sundargarh district - The New Indian Express",
-      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPanl0RmFNRnRsWGZiNEdRY1RNbVBrc2xvaktocE9Fd3E2X29JdF9kZXhnS1V1N2h1RTFVODhNb0hLYnFhR1ItM3lxcGtvWHpBcGVuNm1IY2x4ekZhdWU5c3ZISFJZQU5kdGljVV8tWWVnZnN2YVlzTlg0Qmw0UE9lSWlhcHdfNzRnVTMybXBQYnhCTURBdzdjWDE4NlM4WS0xU0JJWVdtdTRWd19iTXhrdVFEQWE2MVljUmpyRDZaY2hCSjZ3VF9yZHEyMDhRVV8ydVR1d0dfTUR1dkwycTU3WNIB7gFBVV95cUxOcVZJWUFrVDZpNl9weEVJVURCTjYwSUhVVW5KQi1LOTV5Y3RueXNRazdoZGNmaDQ5NTdhdEhqel9TaUJGSjF0bmNLdmk4dmtQM3hwNTR6TjYwVExNTFNHVVJ4UGJRLTFfQ1QtV0FIeEhURVZiR0dXYW9hM0IzTmREMWpvR012ZGVzcUNzZVZWMS1uLWNlYXc5TUFXQ3dzS2pyNWdNRTVZVUE2LWh3RFQzcGNPczJzdklPVDB3dnZGaXVxWncxanNFb2szRUtQczJwcU15ZnhJaGJIZlFwZkpZTmJSUlk0TnF4cDBlbVpB?oc=5",
+      "title": "Odisha: Sundargarh cops bust fly ash racket, 21 trucks held - The New Indian Express",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOUWxSLThYdUpYR3FFQzIwa1FQVXNiajdCcm5fMDFuU0FKMTVXa01GM1Z2bnNpOFYxZjNGc0RRSWJCLXNZRHpEdHBtWjlyWW1yVFVLSVlrejNKeVIwMXhpQ250cnlDZDN3NHVDQlh1bjVEUkltNEE3QjdOeXdwb1pSYWllQ19JOGZzQXNfaVBUZlR0bkRhZ2FLaGVHSXMyaWRFZHdVb1pZN08tcEJ4ZVJGdnVlM1dISnfSAcQBQVVfeXFMTXF1dzJ2WnowS3JnVFBBUDlrNkJRamZwTENzY3k4UmVhbFJ6OXZxc1hjSUVYNHdQN1NTWkZ6NDZyVVNiZVJCcUZ5czhwN0dkbDRvbFBlcmFVRlc0aUpaNi1DZVZzRVhKU1NfRldoYkpvVzFuU1RzZmdLaWtER0tKTTNwZ1htcnljQmlrc1ptdDdtRUhURUM1SkFna1hSWUVxUU5JaDlKNFF3QlVRUUs4UHM1Qk5OOVpVX1NUN1JoM1c5VWNrQw?oc=5",
       "source": "The New Indian Express",
-      "date": "23 Nov 2026, 09:39 AM"
+      "date": "28 Nov 2026, 08:53 AM"
     },
     {
       "title": "\"Beacon of hope\": Jairam Ramesh welcomes SC verdict quashing Odisha's 2021 land acquisition in Sundargarh - ANI News",
@@ -26,7 +26,13 @@ window.NEWS_DATA = {
       "title": "Rourkela Airport expansion may affect 1,500 houses, residents express concern - Industry Odisha",
       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOb3EtYTlrMkxsTzZtLUdjbXA4RjdLVzE4OVVyamtQM0N1NER5T2k3bU5lV05JODdGaEZUV214clEzdW9kYmRoQUNNYU5vWXZuQ0V0cFZ6cnR4TDZhNnJnOGR0ZjlCUFA4RFdhMEwxc0RQUGFseTRmTUh4bXV6MkJXSE5ad0ZSSzJ1TzVabzE4dlduX0dlZmZLbGRjTm9veGhTTWlXb0p5RWFad1NNRmpYcS1YWUJKMVk?oc=5",
       "source": "Industry Odisha",
-      "date": "29 Nov 2026, 03:30 AM"
+      "date": "28 Nov 2026, 04:02 PM"
+    },
+    {
+      "title": "₹36 Crore Excise Duty Evasion | Gutkha Businessman Arrested in Rourkela - Kanak News Odisha",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNU3h1bDk3S2hrNy1lSDVHQ2xLRHpTSF9RbGpIeHRtb0JLZUZkdXRKRVZ6LWVFVjdtYllKRmhqTVp4U0NKWjJiRTVyaHk2b3hCVGhQS1lJYzZnSV90NmZ2SVZYMDVKODBIbzFvT1BLME9nMWh4NDhyVXREblpyeE5adFF4YlRMQ1NsN3ZzeXptLTdZT2NXbGEzQ3RBZXlQa1loNU9CZGVPUHp4RkJjYnk3dkFrWEg4MTBFX3fSAboBQVVfeXFMTVN4dWw5N0toazctZUg1R0NsS0R6U0hfUWxqSHh0bW9CS2VGZHV0SkVWei1lRVY3bWJZSkZoak1aeFNDSloyYkU1cmh5Nm94QlRoUEtZSWM2Z0lfdDZmdklWWDA1SjgwSG8xb09QSzBPZzFoeDQ4clV0RG5acnhOWnRReGJUTENTbDd2c3l6bS03WU9jV2xhM0N0QWV5UGtZaDVPQmRlT1B6eEZCY2J5N3ZBa1hIODEwRV93?oc=5",
+      "source": "Kanak News Odisha",
+      "date": "29 Nov 2026, 01:14 PM"
     },
     {
       "title": "Rourkela police bust fly ash transport racket, seize 21 trucks - The Times of India",
@@ -35,16 +41,10 @@ window.NEWS_DATA = {
       "date": "29 Nov 2026, 01:43 AM"
     },
     {
-      "title": "Odisha: Sundargarh cops bust fly ash racket, 21 trucks held - The New Indian Express",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOUWxSLThYdUpYR3FFQzIwa1FQVXNiajdCcm5fMDFuU0FKMTVXa01GM1Z2bnNpOFYxZjNGc0RRSWJCLXNZRHpEdHBtWjlyWW1yVFVLSVlrejNKeVIwMXhpQ250cnlDZDN3NHVDQlh1bjVEUkltNEE3QjdOeXdwb1pSYWllQ19JOGZzQXNfaVBUZlR0bkRhZ2FLaGVHSXMyaWRFZHdVb1pZN08tcEJ4ZVJGdnVlM1dISnfSAcQBQVVfeXFMTXF1dzJ2WnowS3JnVFBBUDlrNkJRamZwTENzY3k4UmVhbFJ6OXZxc1hjSUVYNHdQN1NTWkZ6NDZyVVNiZVJCcUZ5czhwN0dkbDRvbFBlcmFVRlc0aUpaNi1DZVZzRVhKU1NfRldoYkpvVzFuU1RzZmdLaWtER0tKTTNwZ1htcnljQmlrc1ptdDdtRUhURUM1SkFna1hSWUVxUU5JaDlKNFF3QlVRUUs4UHM1Qk5OOVpVX1NUN1JoM1c5VWNrQw?oc=5",
-      "source": "The New Indian Express",
-      "date": "28 Nov 2026, 08:53 AM"
-    },
-    {
-      "title": "Fly ash transport racket busted in Sundargarh, 4 held - The Times of India",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQZ1RmLVRKQU5vNU1zMzRSNnlpY0Q2T2xhXzNnVmY4V2kzWmdEZGU3U2lIMGtDOTVUVDFuQzdzdG1KTjlRazNkcmF5bVAtYmttYVhYU1RMUzJMQlo2YzFmWG5DSTBlQ1BKS0l6dE55OW5FQzNJWkdqMmFIWGJsRGl4QWx4R1BJLUJoMWU5YjBCUTNDQS1GMG9iTWY2VzF2UHBYLUljazVaV2FBUXNabmVmNjZEbHozU3M1UFZYNHdXaUVFWnR2NEJLcHBzZ9IB0AFBVV95cUxQOEI1dDdWaXVLaHBrVFl0dGRmOWlfZWttd0RtMERDT0lqblA1Rzk1NGJqeFRZaFA1LUpLY2RoXzFQdFYtcXhGZ2o0eGsyQjl5VmhTbDl0T0dJekwtY1N3c09jVXdEVktpZ29BVWlFWVJVSV9rd1Z3aUtNWFZwczNBZXBNaVpzdUdheU4zSW9yR1FiYW5mbldOMm9seE00ZUphUVduRGNkNHhwVHpXU1FrUC1fc0x3UlpiMFBsQXhzd0hZektjVGE3TXhfRkNqOXY1?oc=5",
-      "source": "The Times of India",
-      "date": "28 Nov 2026, 12:47 PM"
+      "title": "Jharsuguda station upgradation: 22 Odisha-bound trains cancelled, 9 others affected, including Vande Bharat, Rajdhani - The Indian Express",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQaUQ4N1JtZlk1c0JOb1N1djVBMGcwNUpZZ25ZYXRwbFFkdHQyX2Rqdy1TRWpEMTVGLUxPeWpxWXNzYnRZTUZyNFZLbkpnRF9tWnJjUFFSbWFOOWhRb2ZsZlBxc25CNGgyMWtyNmRLb3VmWGMtUXV4NEQ1WnI2Q3VWMnhPVmpPbnd4Yks1YW0xdl9GdXdMSEo4OUZoSnNua3FnbmhwU3NNMWZmSXfSAbIBQVVfeXFMTk42Wlp3N0FFcnF1bjdCMllNYU5Pb205RUEzRVFhUFZDS09md1NYcmhNb0xCQkRTSndyT0Vhbmd3Zm44NWhwZnRvUHVFcXhKNnRxLW9sMmZ5OHhSX2gxNEVlYmtfWXFJUFdTTk9KMjNWTVZnSFBlcXJyTWFnSnc4NVlBaHRvUlhCQlVseGhrTnRpaVpwakUxNmZwZUVyRWNmWEJBS0JjcE56UXVDRV9QNVVlZw?oc=5",
+      "source": "The Indian Express",
+      "date": "30 Nov 2026, 02:12 PM"
     },
     {
       "title": "Odisha: Mentally ill man tied to tree, assaulted on CHC premises - The New Indian Express",
