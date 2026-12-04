@@ -1,6 +1,6 @@
 /* Updated daily by GitHub Actions (.github/workflows/daily-sync.yml) */
 window.NEWS_DATA = {
-  "updated": "03 Dec 2026, 03:27 AM IST",
+  "updated": "04 Dec 2026, 06:54 AM IST",
   "source": "Google News RSS",
   "query": "Sundargarh OR Rourkela Odisha when:7d",
   "items": [
@@ -29,28 +29,28 @@ window.NEWS_DATA = {
       "date": "28 Nov 2026, 04:02 PM"
     },
     {
-      "title": "NIT Rourkela Cutoff 2026 (Out): Check JEE Main Round & Year-Wise Cutoff Trends - Shiksha.com",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNck4xaUdNWWFWT0xsNVoxTDhqV1pBd0t5cDBPUm1ia2hOQmk1Y3h6My1VT3MyS2x5d2ZpMlk3Nld6TnRvSm5GOUFtTUhXV2ZaY1I3WnYxek9wbmtCbWEwWDhWUHhZbXRmVFlNT01VeG1SbWRmNGg5aFdQZUQta2MzVGVZNzVKejlEZ1hxaUswLWZabkRYZ3VUZQ?oc=5",
-      "source": "Shiksha.com",
-      "date": "26 Nov 2026, 01:30 PM"
+      "title": "Odisha: NIT Rourkela turns pharmaceutical waste proteins into Hydrogels for wound healing - Organiser",
+      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNNXRmWnNfUXZ4dmRnck52VGdlM2ZlcnJxLXZoS3liSTNFMFF1aU5DcnJHbTBjdUc3bF9iZXphUDJkNUNqRE56Wnd4bEtKdENxM1VFa2oxVEVQZkZpa252TXJaaFRPR2VIYzhfWFZfdDZjeVpXcjJDX19HbWRRdXBBZDBkVU5nUURIV1VNb3BxY002WXF6TEhncGhvaVFzc2NoS2tNOEFSd09aSmJmUU4xWWxUME9Sa3BTNy05Rk5qalhvVjVfakROdkJnRHFUZ1hBWVNMcFBDb1ZRY291TWtqSWJMNNIB6AFBVV95cUxNNEF2RWl5ck9GNGVvYndXWm9sdGVMWDVWd0kzeVBVdjltWWVxTnBvallsS2g4R0ZTeEl0aVVlZm0xWVNsZFhQaFR0c0ZySnl6WS1nSXpra1N4N29qSXRlMk9PUW93SDE3OENJNTNaTDBTbURoSmpNUE5oUXNaUU9Dek1TOGdJaExXM0NpTkg4ZkdVNDUtNWFReVZfT1dQejRfalFQNnp0T2pnbkUyMm5xRFNnMWM2QnZJd2RoRndoMlBDdUZUYmczZlhRV2lZRFgyNG5jUWFZY3hjUG9CczBDTndKZkVqLVBD?oc=5",
+      "source": "Organiser",
+      "date": "29 Nov 2026, 06:44 PM"
     },
     {
-      "title": "Specialist Doctors Bring Healthcare to Remote Odisha Village - Deccan Chronicle",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOT1A5Y3Y2b3ZDMjRqQ0ptVXJDeHVoTi10MHUxZmlGN3MtV0xTOWNxTEVUSXhWbTNkT1BpV0pON2xjWG1QUXNIbTk4MnlieVQ2WTE2cU9rUFhjSGhoMURjRDlfWEdzc19TTE9RTVA1MTRBMEhzUGJURFRWNmZQNHZHelNtQWdvQlpFZkU1ZnRBVzFzNWRHNmRLYXRuR19sVzJsMkxHa0JpU0Jld1otTmpES9IBsAFBVV95cUxOT1A5Y3Y2b3ZDMjRqQ0ptVXJDeHVoTi10MHUxZmlGN3MtV0xTOWNxTEVUSXhWbTNkT1BpV0pON2xjWG1QUXNIbTk4MnlieVQ2WTE2cU9rUFhjSGhoMURjRDlfWEdzc19TTE9RTVA1MTRBMEhzUGJURFRWNmZQNHZHelNtQWdvQlpFZkU1ZnRBVzFzNWRHNmRLYXRuR19sVzJsMkxHa0JpU0Jld1otTmpESw?oc=5",
-      "source": "Deccan Chronicle",
-      "date": "01 Dec 2026, 07:08 PM"
+      "title": "Odisha: NIT Rourkela Hosts International Conference on Sustainable Bioprocesses - OdishaPlus",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPM2hJVFV3UjBhcHR2UzIyLU9UQkFpdU9CX1pHQzh6aVNSZHV4aGtSRVFQTGZSRVFKUzF3OTJNbjd5MjJvQ2xYcXlQVTJLN3RvMlRpX0JZV1RtTml6YjFUZHlSU1NIVnA4TUR3TUp4ckRWSjdJWnZha2swc1l3VU1LdGtta2s4aWYwcVdKd2UzbnlZbW15Q1NIWHlnaHI?oc=5",
+      "source": "OdishaPlus",
+      "date": "03 Dec 2026, 02:26 PM"
+    },
+    {
+      "title": "From Odisha To Omaha: Ajit Jain, The Indian Buffett Said Was \"Smarter Than I Am\" - NDTV Profit",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNOG5La0VIWkpzNEEwUXBYa2Z0WDJPOVNEM0dFTzR3Tlc1b1ZJbl90RHlKMGZ2TFN1a0hRNmp1cUNfdm5lUHpieHg5MXF5RkFzTFdDYXdIZF9UMVZDVTlsamhQZ3BveUJtdG1Jd3VOOEdEa0I2d1paZ2hpT0x3NVlkVUpxYXhZYU1MTmFqVDl5YnFvOURiTkJ0dld2UlR0T2MtbnVJVEszazk5NUtwY0o5aXRMRHplcmtpeEFUcdIBxAFBVV95cUxPYlo3YUZlZlFsXy01cWhWS0lCbXpTMThKcVU0SXBrTGdtdGpLempRUzNLUWVLVnpnQUZqNk83OFBucFgzdnBZZ0kxeE1pMkpudDJRX3hFWnRXa192clNRdzNKWW1PMXNRNU5wYndIaTdmRjNOZXFhcjdCR3p6ay1oWDFZZExxQVQtempNck5keXdxWGhCclhKTWZmMGRUcTR2Z2hpLThKLWlCZG9mV0s2M01hMV9ISER3ekNjazRmcmRjYUIz?oc=5",
+      "source": "NDTV Profit",
+      "date": "02 Dec 2026, 11:00 AM"
     },
     {
       "title": "Odisha: Sundargarh cops bust fly ash racket, 21 trucks held - The New Indian Express",
       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOUWxSLThYdUpYR3FFQzIwa1FQVXNiajdCcm5fMDFuU0FKMTVXa01GM1Z2bnNpOFYxZjNGc0RRSWJCLXNZRHpEdHBtWjlyWW1yVFVLSVlrejNKeVIwMXhpQ250cnlDZDN3NHVDQlh1bjVEUkltNEE3QjdOeXdwb1pSYWllQ19JOGZzQXNfaVBUZlR0bkRhZ2FLaGVHSXMyaWRFZHdVb1pZN08tcEJ4ZVJGdnVlM1dISnfSAcQBQVVfeXFMTXF1dzJ2WnowS3JnVFBBUDlrNkJRamZwTENzY3k4UmVhbFJ6OXZxc1hjSUVYNHdQN1NTWkZ6NDZyVVNiZVJCcUZ5czhwN0dkbDRvbFBlcmFVRlc0aUpaNi1DZVZzRVhKU1NfRldoYkpvVzFuU1RzZmdLaWtER0tKTTNwZ1htcnljQmlrc1ptdDdtRUhURUM1SkFna1hSWUVxUU5JaDlKNFF3QlVRUUs4UHM1Qk5OOVpVX1NUN1JoM1c5VWNrQw?oc=5",
       "source": "The New Indian Express",
       "date": "28 Nov 2026, 08:53 AM"
-    },
-    {
-      "title": "Fly ash transport racket busted in Sundargarh, 4 held - The Times of India",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQZ1RmLVRKQU5vNU1zMzRSNnlpY0Q2T2xhXzNnVmY4V2kzWmdEZGU3U2lIMGtDOTVUVDFuQzdzdG1KTjlRazNkcmF5bVAtYmttYVhYU1RMUzJMQlo2YzFmWG5DSTBlQ1BKS0l6dE55OW5FQzNJWkdqMmFIWGJsRGl4QWx4R1BJLUJoMWU5YjBCUTNDQS1GMG9iTWY2VzF2UHBYLUljazVaV2FBUXNabmVmNjZEbHozU3M1UFZYNHdXaUVFWnR2NEJLcHBzZ9IB0AFBVV95cUxQOEI1dDdWaXVLaHBrVFl0dGRmOWlfZWttd0RtMERDT0lqblA1Rzk1NGJqeFRZaFA1LUpLY2RoXzFQdFYtcXhGZ2o0eGsyQjl5VmhTbDl0T0dJekwtY1N3c09jVXdEVktpZ29BVWlFWVJVSV9rd1Z3aUtNWFZwczNBZXBNaVpzdUdheU4zSW9yR1FiYW5mbldOMm9seE00ZUphUVduRGNkNHhwVHpXU1FrUC1fc0x3UlpiMFBsQXhzd0hZektjVGE3TXhfRkNqOXY1?oc=5",
-      "source": "The Times of India",
-      "date": "28 Nov 2026, 04:09 PM"
     }
   ]
 };
