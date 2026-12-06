@@ -1,6 +1,6 @@
 /* Updated daily by GitHub Actions (.github/workflows/daily-sync.yml) */
 window.NEWS_DATA = {
-  "updated": "05 Dec 2026, 01:49 PM IST",
+  "updated": "06 Dec 2026, 01:32 PM IST",
   "source": "Google News RSS",
   "query": "Sundargarh OR Rourkela Odisha when:7d",
   "items": [
@@ -11,9 +11,9 @@ window.NEWS_DATA = {
       "date": "30 Nov 2026, 08:57 AM"
     },
     {
-      "title": "CCA Odisha Successfully Conducts Nationwide Digital Life Certificate Campaign 5.0 - www.pib.gov.in",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB1LTVGQjlJRFgzc0VXNmlTek9ITHA5Z0d4Qk1lcG5Oa3U5bUJWOWxXUm1vbFdIOTNzc2RReHhJTlBEY3dyVUg4eXJBV1A5eWF5bDI0b0JKeWxsZzlxNGotNFByRVZHTjVr?oc=5",
-      "source": "www.pib.gov.in",
+      "title": "CCA Odisha Successfully Conducts Nationwide Digital Life Certificate Campaign 5.0 - pib.gov.in",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5mOFlyZkh4REQyNlRYWlZ4akJ2eTJYZjIzRjU3MkxCNTBIb2RnUEpoU3RtMjhqQXl2SVNTM2VPSGg3TVJUbC04LUlsNHBlYmtaSnNxeEJ6M1F0eXdnTzZOM0J4dw?oc=5",
+      "source": "pib.gov.in",
       "date": "04 Dec 2026, 06:09 PM"
     },
     {
@@ -35,22 +35,22 @@ window.NEWS_DATA = {
       "date": "29 Nov 2026, 06:44 PM"
     },
     {
-      "title": "Rourkela Airport expansion may affect 1,500 houses, residents express concern - Industry Odisha",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOb3EtYTlrMkxsTzZtLUdjbXA4RjdLVzE4OVVyamtQM0N1NER5T2k3bU5lV05JODdGaEZUV214clEzdW9kYmRoQUNNYU5vWXZuQ0V0cFZ6cnR4TDZhNnJnOGR0ZjlCUFA4RFdhMEwxc0RQUGFseTRmTUh4bXV6MkJXSE5ad0ZSSzJ1TzVabzE4dlduX0dlZmZLbGRjTm9veGhTTWlXb0p5RWFad1NNRmpYcS1YWUJKMVk?oc=5",
-      "source": "Industry Odisha",
-      "date": "28 Nov 2026, 04:02 PM"
-    },
-    {
       "title": "18 Trains Cancelled, Several Short-Terminated Over Railway Modernization Work In Odisha's Jharsuguda - ETV Bharat",
       "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPazYtcHIzczU2YUJuQVA1V1ppYU9FRHZ4ZnhkQ3QwSkx0LVJIeDhjRzBYQ0pmR2dUc2p6TVVOVkllaUlsSkdPcERHR2dzbkFadDQ2bHZnckp0UFRWZzZVOG1kd0lPdW9kMUtqRUdKNUdUQXdpT0FlREFvNkdWS21YUTg5dHE2UURKOVNZTUdJcHhicEw3Y0htYzlpa0xvUGRlVVpxQ2dIUXoyT05QSko0TWlLYmVRSGUxMDBmb2d3Z29ZRHZOUFZvTDhTSFFOVUhuQ0l2SFNPNGI0aHZqeEFZVXVB0gHnAUFVX3lxTE5fN01SWUVUU1dOcGxmX3BxWmZxZ0NTeTVUYk9xYzNWcnVLVV9yQVVSeXdpUEhobU03czVucXYyeU1OcmlUekF2UWZBU09KZUU1THlhRkZ2XzhEZUx2b3VxYmw2NHdMU1hxTzZiT2lFT3BkUE5uUHBNZmRNQTdtRGJzYU9QcEM2bjk5Z0EwY0JldUZ4QUFFVVE2aXo1alIxWmdkWkExUnBObmlPTFg0RzBHRUx0ZEtCSTJSUk1Edi14NjM4anBXbGxqUzRvNmJEWC1GRm4tVGp4VjZFSDRSS01qVlRMODZRUQ?oc=5",
       "source": "ETV Bharat",
       "date": "29 Nov 2026, 08:57 PM"
     },
     {
-      "title": "From Odisha To Omaha: Ajit Jain, The Indian Buffett Said Was \"Smarter Than I Am\" - NDTV Profit",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNOG5La0VIWkpzNEEwUXBYa2Z0WDJPOVNEM0dFTzR3Tlc1b1ZJbl90RHlKMGZ2TFN1a0hRNmp1cUNfdm5lUHpieHg5MXF5RkFzTFdDYXdIZF9UMVZDVTlsamhQZ3BveUJtdG1Jd3VOOEdEa0I2d1paZ2hpT0x3NVlkVUpxYXhZYU1MTmFqVDl5YnFvOURiTkJ0dld2UlR0T2MtbnVJVEszazk5NUtwY0o5aXRMRHplcmtpeEFUcdIBxAFBVV95cUxPYlo3YUZlZlFsXy01cWhWS0lCbXpTMThKcVU0SXBrTGdtdGpLempRUzNLUWVLVnpnQUZqNk83OFBucFgzdnBZZ0kxeE1pMkpudDJRX3hFWnRXa192clNRdzNKWW1PMXNRNU5wYndIaTdmRjNOZXFhcjdCR3p6ay1oWDFZZExxQVQtempNck5keXdxWGhCclhKTWZmMGRUcTR2Z2hpLThKLWlCZG9mV0s2M01hMV9ISER3ekNjazRmcmRjYUIz?oc=5",
-      "source": "NDTV Profit",
-      "date": "02 Dec 2026, 11:00 AM"
+      "title": "Odisha: NIT Rourkela Hosts International Conference on Sustainable Bioprocesses - OdishaPlus",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPM2hJVFV3UjBhcHR2UzIyLU9UQkFpdU9CX1pHQzh6aVNSZHV4aGtSRVFQTGZSRVFKUzF3OTJNbjd5MjJvQ2xYcXlQVTJLN3RvMlRpX0JZV1RtTml6YjFUZHlSU1NIVnA4TUR3TUp4ckRWSjdJWnZha2swc1l3VU1LdGtta2s4aWYwcVdKd2UzbnlZbW15Q1NIWHlnaHI?oc=5",
+      "source": "OdishaPlus",
+      "date": "03 Dec 2026, 02:26 PM"
+    },
+    {
+      "title": "‘Not even paper consent’: How Supreme Court’s Dalmia Cement ruling reaffirms Gram Sabha authority in Scheduled Areas - Down To Earth",
+      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPc3pIcFlPUmdsdDFxYmJaaGs0bGxYTGZwQ2czN3dra2Z6b1lwMHVfQmhyTFJJQnlRTWxyNkwwS1F2dTBqeVMta05LVHV6M2RRbllndDFsWHBCeV8yTGVMTTdoOTJoSEdmWjhkdHdNeGxScmtkTVhBQXhLOVBKOWltMnFpM0xWX3pGMGc2TFR5TV83U2J2WWo0X1dhbFZTN1RpNXpDYTJ5S2ZfRFh4T2RyYndZMTlteW56TVlPenl4UXExekJTZTNub1Y5WDBtWVZlcUpST0h6cG5hX1ZhWWxRUU9ZVWnSAfIBQVVfeXFMTWdCTXQ1N01BZXNBaFVzY3ZjU2JjM1ZsZzk1bjhuUW5PR3RQVWdEZ0NQcWhjQ1VCZHk2b2M2TzB6RjltZU9KTlBnSmlTNlBQNGlxT3RkbEVQcTZFcGU0NGRFQ0xFbnNuLTBOT2ZBcTJoUzJLS3BBWFQ5M2hVMFVUM2R3T3Q5ZEJyN3EwUU45c1JOQUhSMjF2T3ZReUZXR011YVNjVlJBWFJ6aHExQjZIU3lIeGp0djFVSlFHMzdSNUt5M2FFWHpBWkFSZE5IWUppY0hyaGk2UGIwUnVhRGpSOThzUEk4SXYtT29DejM3M0ZueFE?oc=5",
+      "source": "Down To Earth",
+      "date": "30 Nov 2026, 05:32 PM"
     }
   ]
 };
