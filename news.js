@@ -1,6 +1,6 @@
 /* Updated daily by GitHub Actions (.github/workflows/daily-sync.yml) */
 window.NEWS_DATA = {
-  "updated": "07 Dec 2026, 02:20 PM IST",
+  "updated": "08 Dec 2026, 04:41 PM IST",
   "source": "Google News RSS",
   "query": "Sundargarh OR Rourkela Odisha when:7d",
   "items": [
@@ -35,22 +35,22 @@ window.NEWS_DATA = {
       "date": "02 Dec 2026, 11:00 AM"
     },
     {
-      "title": "Odisha: NIT Rourkela Hosts International Conference on Sustainable Bioprocesses - OdishaPlus",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPM2hJVFV3UjBhcHR2UzIyLU9UQkFpdU9CX1pHQzh6aVNSZHV4aGtSRVFQTGZSRVFKUzF3OTJNbjd5MjJvQ2xYcXlQVTJLN3RvMlRpX0JZV1RtTml6YjFUZHlSU1NIVnA4TUR3TUp4ckRWSjdJWnZha2swc1l3VU1LdGtta2s4aWYwcVdKd2UzbnlZbW15Q1NIWHlnaHI?oc=5",
-      "source": "OdishaPlus",
-      "date": "03 Dec 2026, 02:26 PM"
-    },
-    {
       "title": "Forest staff strike: Villagers in Odisha's Sundargarh use hot iron to drive elephants away - The New Indian Express",
       "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNY0xBa05yZVNhY0ZiWnRWNTdQNXl6ZjlWVThVaHM2WmI1amZPOVZUSF9CSjR4a1VlSXk5WEg3OHM1YXJsNHI2bUI2Q3JOQVFZdFBMQjE0MFJGdzlZd2lLczJ4Vm1JWG5yNF9WNWZZZU9qaFNzWkstMXJ3ZzUwaTllc1RoVkNKLWRORUFwTXNlRTB6UWdob3prRkYyNEtNU3RGUmpKNFM3dEJ1M0NidnN0U0IxX3lzc3R0UXY2dVp5a2VHblc0S0I5Y1ludXF1c3VaSUdtb0w2cV85emtuY09pZdIB7gFBVV95cUxNVlBYRURELVRXLWNIM184QXM1RWo1WHpxOW9EWmdNMGJwVjlKcGtpQkkxeVZSeVV2bDdKN294TnpEaU9mYXlnVFFDa01zWEwtU2V3TDZTV3FEdlVTZ1ZvRGtjOHI4UkxhUUN3M1FqU1pJQ08xbXFaYXJWbmZLT0o1d1dZY29jTlVzTmtoa20wLTVpemlJR1pHaTVWTUVuUDZvb3NqWjZhUXYzN1JSS282ZFo3VjFZUC1kd2huR1RHbm5TZVVsS0JOQVNjdTJLSlR3b0tsbDc4M3dmWi1Uc0tnTTN4NnVScW1kT1ZPTTF3?oc=5",
       "source": "The New Indian Express",
       "date": "03 Dec 2026, 08:55 AM"
     },
     {
-      "title": "‘Not even paper consent’: How Supreme Court’s Dalmia Cement ruling reaffirms Gram Sabha authority in Scheduled Areas - Down To Earth",
-      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPc3pIcFlPUmdsdDFxYmJaaGs0bGxYTGZwQ2czN3dra2Z6b1lwMHVfQmhyTFJJQnlRTWxyNkwwS1F2dTBqeVMta05LVHV6M2RRbllndDFsWHBCeV8yTGVMTTdoOTJoSEdmWjhkdHdNeGxScmtkTVhBQXhLOVBKOWltMnFpM0xWX3pGMGc2TFR5TV83U2J2WWo0X1dhbFZTN1RpNXpDYTJ5S2ZfRFh4T2RyYndZMTlteW56TVlPenl4UXExekJTZTNub1Y5WDBtWVZlcUpST0h6cG5hX1ZhWWxRUU9ZVWnSAfIBQVVfeXFMTWdCTXQ1N01BZXNBaFVzY3ZjU2JjM1ZsZzk1bjhuUW5PR3RQVWdEZ0NQcWhjQ1VCZHk2b2M2TzB6RjltZU9KTlBnSmlTNlBQNGlxT3RkbEVQcTZFcGU0NGRFQ0xFbnNuLTBOT2ZBcTJoUzJLS3BBWFQ5M2hVMFVUM2R3T3Q5ZEJyN3EwUU45c1JOQUhSMjF2T3ZReUZXR011YVNjVlJBWFJ6aHExQjZIU3lIeGp0djFVSlFHMzdSNUt5M2FFWHpBWkFSZE5IWUppY0hyaGk2UGIwUnVhRGpSOThzUEk4SXYtT29DejM3M0ZueFE?oc=5",
-      "source": "Down To Earth",
-      "date": "30 Nov 2026, 05:32 PM"
+      "title": "Gold Rate Today in Sundargarh 8th December, 2026 : 22 & 24 Carat, Todays Gold Price in Sundargarh - Business Today",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8xSFZJN0pSdzY4TGFxQ3FVdng4LUFudWhCSjVSQ0lZTGItT24xREIwZS04c3c3VDVSaUpDM201alNqcFlENUtIUDZybEM5VXdSUmtnaGphVTFueDIwbndMMHQ0Y1BFbjdLWVBIaW5GMy1FOVYwVlg0?oc=5",
+      "source": "Business Today",
+      "date": "08 Dec 2026, 11:05 AM"
+    },
+    {
+      "title": "Specialist Doctors Bring Healthcare to Remote Odisha Village - Deccan Chronicle",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPYXFCYzRaOGtsQmZicVV3b3ZMVlZ4djdRYmdYVTAyNmFxWE5xal9RcTc5ejNkRUtUdzduNXdsYi16UThqUy13SFJvS0w0Tmt1Z2s1WkNsZFVUVjRZV0Ixdm1zaXI3cG9zNGdjaGVlczVSeVNsM3Fob0JGd0JsX3VYVEYtYU5ScmhneUctbDFOU2Npd1g3Sm14QW5mOGlydm8zZFNBWE1EQVNCcDjSAbABQVVfeXFMTk9QOWN2Nm92QzI0akNKbVVyQ3h1aE4tdDB1MWZpRjdzLVdMUzljcUxFVEl4Vm0zZE9QaVdKTjdsY1htUFFzSG05ODJ5YnlUNlkxNnFPa1BYY0hoaDFEY0Q5X1hHc3NfU0xPUU1QNTE0QTBIc1BiVERUVjZmUDR2R3pTbUFnb0JaRWZFNWZ0QVcxczVkRzZkS2F0bkdfbFcybDJMR2tCaVNCZXdaLU5qREs?oc=5",
+      "source": "Deccan Chronicle",
+      "date": "01 Dec 2026, 07:08 PM"
     }
   ]
 };
