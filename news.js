@@ -1,6 +1,6 @@
 /* Updated daily by GitHub Actions (.github/workflows/daily-sync.yml) */
 window.NEWS_DATA = {
-  "updated": "08 Dec 2026, 04:41 PM IST",
+  "updated": "09 Dec 2026, 05:24 PM IST",
   "source": "Google News RSS",
   "query": "Sundargarh OR Rourkela Odisha when:7d",
   "items": [
@@ -11,28 +11,16 @@ window.NEWS_DATA = {
       "date": "05 Dec 2026, 08:15 AM"
     },
     {
-      "title": "CCA Odisha Successfully Conducts Nationwide Digital Life Certificate Campaign 5.0 - pib.gov.in",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5mOFlyZkh4REQyNlRYWlZ4akJ2eTJYZjIzRjU3MkxCNTBIb2RnUEpoU3RtMjhqQXl2SVNTM2VPSGg3TVJUbC04LUlsNHBlYmtaSnNxeEJ6M1F0eXdnTzZOM0J4dw?oc=5",
-      "source": "pib.gov.in",
-      "date": "04 Dec 2026, 06:09 PM"
-    },
-    {
-      "title": "Odisha Under-23s vs Himachal Pradesh U23 at Sundargarh, Col C K Nayudu Trophy Elite, 2-5 Feb 2027 - BCCI",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAxYldnZjdDZUQzNHZDNWJLS3BVZ0JWVnJzbHozZXIzMllXTVBGSlBubWl2Ymg5eWM1b0R0SzZKVFFsSWR0LWZtSE5sdXg5X2FERW1zZVNsMkx0MmFfMzV5Z0s1MnBkYUJQQll5ZG44S0x0ZndMcmc?oc=5",
-      "source": "BCCI",
-      "date": "02 Dec 2026, 08:20 AM"
-    },
-    {
-      "title": "ଜଙ୍ଗଲରେ ଚାଲିଥିଲା ମଦ ରନ୍ଧା! Sundargarh Illegal Liquor Raid | 4,000 Litres of Mahua Wash Destroyed - Kanak News Odisha",
-      "link": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxNS1RMQVNDTDZYTmc2WDVXcGNyYTRfRmtYaDFfN2REa3RSOXJlajZXU1VqYjN6RFVobWdFS2EzTXBMNTRfS2hOSzhxVjZ0UUhEWTQxQVBsbkd2Q2dmQlZPcFV5NzZaOEJGTlpIV1BVX0k4N3V3RXdONm9hd1Q2NTdxTGtFeGlFcFdxNU9nOUc2WXZXTlJWb09kUlNXM04xeElYVGgtMXlVY1oyejVGeDlvWjlBRUFDZzZMd1BjanA0aFFPNU5MODBId3Vma1NyLS1HVExDTXhLN3RYeE9vcmVGQ3dsQWFXYm54S3ZYRE9PQ1RtS3NIZEJHRTlZZmFCWGVvUmRTNFRRelJOZ2VPOGJ3SjNYUzg5NG5CU251MkdDdkI5WmZHRFduaWpXckpPQi1QMHF0a3BhSVQ2VzdFZ0JhQjJ5MUg0ZXNTbWNnTENKX0hhU2ktcVNuZ1NkeXFMVGhGNEdfQdIB5AJBVV95cUxNS1RMQVNDTDZYTmc2WDVXcGNyYTRfRmtYaDFfN2REa3RSOXJlajZXU1VqYjN6RFVobWdFS2EzTXBMNTRfS2hOSzhxVjZ0UUhEWTQxQVBsbkd2Q2dmQlZPcFV5NzZaOEJGTlpIV1BVX0k4N3V3RXdONm9hd1Q2NTdxTGtFeGlFcFdxNU9nOUc2WXZXTlJWb09kUlNXM04xeElYVGgtMXlVY1oyejVGeDlvWjlBRUFDZzZMd1BjanA0aFFPNU5MODBId3Vma1NyLS1HVExDTXhLN3RYeE9vcmVGQ3dsQWFXYm54S3ZYRE9PQ1RtS3NIZEJHRTlZZmFCWGVvUmRTNFRRelJOZ2VPOGJ3SjNYUzg5NG5CU251MkdDdkI5WmZHRFduaWpXckpPQi1QMHF0a3BhSVQ2VzdFZ0JhQjJ5MUg0ZXNTbWNnTENKX0hhU2ktcVNuZ1NkeXFMVGhGNEdfQQ?oc=5",
+      "title": "🔴ବାଘ ଆତଙ୍କ | Tiger Terror in Sundargarh | Fear Grips Local Residents | Odisha News - Kanak News Odisha",
+      "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNdWJoNkxwN2ZPMTdITEtWVlljTzhsc19lRXpjNjh5algzUDFieFhvVnB2emw3NEJzdWZtcWVjbXdUQzc1TmFYOVlJck5wMzA1OVRFY1BzcW5jUjg2YXl5VE9EdTBwa3lOVVVNckpweUZ5SnpEUlQzeXBEd3JQdHpOdFVUMTJ4cHpHNVN3YVFBQ0VQbTR4TmtuTjFTWDZ0NTZPNlZjZFpiX3ozamhIZzU4U3dtUzdJRXU1dms4d0xnRWNfaEUwaW5nWWRSYm80aWNPLWszM1ZKTmNIdHJpemQtRzJqY3RPenFQNHBQYWswMG5yaE9JMTk3T1dTSDkxQnlJ0gGAAkFVX3lxTE11Ymg2THA3Zk8xN0hMS1ZWWWNPOGxzX2VFemM2OHlqWDNQMWJ4WG9WcHZ6bDc0QnN1Zm1xZWNtd1RDNzVOYVg5WUlyTnAzMDU5VEVjUHNxbmNSODZheXlUT0R1MHBreU5VVU1ySnB5RnlKekRSVDN5cER3clB0ek50VVQxMnhwekc1U3dhUUFDRVBtNHhOa25OMVNYNnQ1Nk82VmNkWmJfejNqaEhnNThTd21TN0lFdTV2azh3TGdFY19oRTBpbmdZZFJibzRpY08tazMzVkpOY0h0cml6ZC1HMmpjdE96cVA0cFBhazAwbnJoT0kxOTdPV1NIOTFCeUk?oc=5",
       "source": "Kanak News Odisha",
-      "date": "06 Dec 2026, 06:42 PM"
+      "date": "08 Dec 2026, 10:18 PM"
     },
     {
-      "title": "From Odisha To Omaha: Ajit Jain, The Indian Buffett Said Was \"Smarter Than I Am\" - NDTV Profit",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNOG5La0VIWkpzNEEwUXBYa2Z0WDJPOVNEM0dFTzR3Tlc1b1ZJbl90RHlKMGZ2TFN1a0hRNmp1cUNfdm5lUHpieHg5MXF5RkFzTFdDYXdIZF9UMVZDVTlsamhQZ3BveUJtdG1Jd3VOOEdEa0I2d1paZ2hpT0x3NVlkVUpxYXhZYU1MTmFqVDl5YnFvOURiTkJ0dld2UlR0T2MtbnVJVEszazk5NUtwY0o5aXRMRHplcmtpeEFUcdIBxAFBVV95cUxPYlo3YUZlZlFsXy01cWhWS0lCbXpTMThKcVU0SXBrTGdtdGpLempRUzNLUWVLVnpnQUZqNk83OFBucFgzdnBZZ0kxeE1pMkpudDJRX3hFWnRXa192clNRdzNKWW1PMXNRNU5wYndIaTdmRjNOZXFhcjdCR3p6ay1oWDFZZExxQVQtempNck5keXdxWGhCclhKTWZmMGRUcTR2Z2hpLThKLWlCZG9mV0s2M01hMV9ISER3ekNjazRmcmRjYUIz?oc=5",
-      "source": "NDTV Profit",
-      "date": "02 Dec 2026, 11:00 AM"
+      "title": "CCA Odisha Successfully Conducts Nationwide Digital Life Certificate Campaign 5.0 - www.pib.gov.in",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB1LTVGQjlJRFgzc0VXNmlTek9ITHA5Z0d4Qk1lcG5Oa3U5bUJWOWxXUm1vbFdIOTNzc2RReHhJTlBEY3dyVUg4eXJBV1A5eWF5bDI0b0JKeWxsZzlxNGotNFByRVZHTjVr?oc=5",
+      "source": "www.pib.gov.in",
+      "date": "04 Dec 2026, 06:09 PM"
     },
     {
       "title": "Forest staff strike: Villagers in Odisha's Sundargarh use hot iron to drive elephants away - The New Indian Express",
@@ -41,16 +29,28 @@ window.NEWS_DATA = {
       "date": "03 Dec 2026, 08:55 AM"
     },
     {
-      "title": "Gold Rate Today in Sundargarh 8th December, 2026 : 22 & 24 Carat, Todays Gold Price in Sundargarh - Business Today",
+      "title": "Gold Rate Today in Sundargarh 9th December, 2026 : 22 & 24 Carat, Todays Gold Price in Sundargarh - Business Today",
       "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8xSFZJN0pSdzY4TGFxQ3FVdng4LUFudWhCSjVSQ0lZTGItT24xREIwZS04c3c3VDVSaUpDM201alNqcFlENUtIUDZybEM5VXdSUmtnaGphVTFueDIwbndMMHQ0Y1BFbjdLWVBIaW5GMy1FOVYwVlg0?oc=5",
       "source": "Business Today",
-      "date": "08 Dec 2026, 11:05 AM"
+      "date": "09 Dec 2026, 04:15 AM"
     },
     {
-      "title": "Specialist Doctors Bring Healthcare to Remote Odisha Village - Deccan Chronicle",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPYXFCYzRaOGtsQmZicVV3b3ZMVlZ4djdRYmdYVTAyNmFxWE5xal9RcTc5ejNkRUtUdzduNXdsYi16UThqUy13SFJvS0w0Tmt1Z2s1WkNsZFVUVjRZV0Ixdm1zaXI3cG9zNGdjaGVlczVSeVNsM3Fob0JGd0JsX3VYVEYtYU5ScmhneUctbDFOU2Npd1g3Sm14QW5mOGlydm8zZFNBWE1EQVNCcDjSAbABQVVfeXFMTk9QOWN2Nm92QzI0akNKbVVyQ3h1aE4tdDB1MWZpRjdzLVdMUzljcUxFVEl4Vm0zZE9QaVdKTjdsY1htUFFzSG05ODJ5YnlUNlkxNnFPa1BYY0hoaDFEY0Q5X1hHc3NfU0xPUU1QNTE0QTBIc1BiVERUVjZmUDR2R3pTbUFnb0JaRWZFNWZ0QVcxczVkRzZkS2F0bkdfbFcybDJMR2tCaVNCZXdaLU5qREs?oc=5",
+      "title": "NIT Rourkela Signs MoUs With NALCO, Canada’s UBC For Materials Research - Deccan Chronicle",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQNDZ5Y096TEVYRldQVWNYZEdxSWk5NVk1b2xCbTBmTGc3allWOHVTNXR3NjdiSDVKcEEyYnFTbHNnN3gtRDNPanh1RS1lUjFsNWllcm1MczlTRGdVSmdiaDR2bGRnLUczU1BuUXlWNklQZTc4NkZMQWdfV1oyeW84dS02YUI3TUpvV19rVG1JQnRISnlfRGlGTG5UbEtwVVJqdnNPTk1STU1uV1ZPZlFiU3FpRTNnWG_SAbwBQVVfeXFMTmgwTEJTYzdfRzVtR0Fmem5BY2lRTjBHbkJMU2hmS1VhbFM5X3JhMTAtTnRZVURMdFhlTjZCRmFjbGtsSlZwU05jV3M3b1BmN3Y1WmctWjhVYUVvU3FpcGx0WnBPempxeExaejNfTjJFeDdHNWpCazBiZnhNS01iM1RQemdSVkFvUTFFb01SaGlEYVhPUjI3eWV2RjQwZURhMldLeTkydzNrdGpLUm84aVFkRkY4RUZfYnI2MDQ?oc=5",
       "source": "Deccan Chronicle",
-      "date": "01 Dec 2026, 07:08 PM"
+      "date": "04 Dec 2026, 02:01 AM"
+    },
+    {
+      "title": "Woman teacher dies in road accident in Sundargarh - The Times of India",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOekMyQ0xOdzByMk5wcVNIMnVjMFZHVjlBcDZiNVkzVndHLU9yUEl2YVVvVy1ZQXhxNlhwSXlrNHdpNUxiVEFxUjU1N254ZWNBS01NaWduU3h3bERBQ3QyUDRQMFpQcmZqRlhxT1lfbThhZmJHZkFuNmUxU1VBZDBabWVqZS02ZXI2XzdpVjZTUzU1WXJzVkxuWnBuZmpUOGc5eWs5UGZaWVBsQ0ttSTVBb2ZiT0pKakpvZ1hNNnEyX09aVUh6LWtz0gHMAUFVX3lxTE42dFQyUk4tVVBfdENRdVhMZXZudjd0Yk5PclExZmZFZWROQ2pCN0g3c1FqekZQMDkwWUJEeFd4U1lTbExtUFN3Tm5vWU5CRUczTUdWM0duTTNfVEpuZVhhN0ZFNXgwdmFhMjIwbjAwRXlYdTBEa0I5U012MXlZUlkxWkd2RDBUbjktRXFNZlY4ZkJIZ1A1RWxrckw0Y1dBWm1hWV82eVFtdnFtQVBKTGxpV1pkd0p2YnBzWXFxVlRxWTg3bHZGR3ZlR3dOUQ?oc=5",
+      "source": "The Times of India",
+      "date": "05 Dec 2026, 05:29 PM"
+    },
+    {
+      "title": "Tiger pugmarks found along Brahmani river in Odisha; 30 camera traps installed to track animal - Moneycontrol.com",
+      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQbjE1YVp5ZUtjYmdYWlRtS2pENVM5dDFwSF9BYURxaHNsUG9wcHJJNU4zV1ZTRFRDUEd4WXp3U0FsZkVOWS0wOW54WGx5OHVURU1kZlJXUjBQTDFiVVNTRVNKWFh6TGZqb2liSlBsU3lLOVJHTTFycVRzVU1tTHpHTlMzTDhPTkhTLVRsUE16eThueXI5dFljNXVyVnNuM1UwZ0VDXzh2UUx5NmkzajBad0RSMTVHbm0xSHNuMHVMY1dSM1ZMcGNQekVwampYd3RyemtxT2VuRDlqWHNpalIxWGxfZFExa3ZrN3ZXb9IB7AFBVV95cUxQbjE1YVp5ZUtjYmdYWlRtS2pENVM5dDFwSF9BYURxaHNsUG9wcHJJNU4zV1ZTRFRDUEd4WXp3U0FsZkVOWS0wOW54WGx5OHVURU1kZlJXUjBQTDFiVVNTRVNKWFh6TGZqb2liSlBsU3lLOVJHTTFycVRzVU1tTHpHTlMzTDhPTkhTLVRsUE16eThueXI5dFljNXVyVnNuM1UwZ0VDXzh2UUx5NmkzajBad0RSMTVHbm0xSHNuMHVMY1dSM1ZMcGNQekVwampYd3RyemtxT2VuRDlqWHNpalIxWGxfZFExa3ZrN3ZXbw?oc=5",
+      "source": "Moneycontrol.com",
+      "date": "09 Dec 2026, 11:36 AM"
     }
   ]
 };
