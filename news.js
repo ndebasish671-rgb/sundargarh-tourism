@@ -1,6 +1,6 @@
 /* Updated daily by GitHub Actions (.github/workflows/daily-sync.yml) */
 window.NEWS_DATA = {
-  "updated": "09 Dec 2026, 05:24 PM IST",
+  "updated": "10 Dec 2026, 08:18 PM IST",
   "source": "Google News RSS",
   "query": "Sundargarh OR Rourkela Odisha when:7d",
   "items": [
@@ -23,16 +23,16 @@ window.NEWS_DATA = {
       "date": "04 Dec 2026, 06:09 PM"
     },
     {
-      "title": "Forest staff strike: Villagers in Odisha's Sundargarh use hot iron to drive elephants away - The New Indian Express",
-      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNY0xBa05yZVNhY0ZiWnRWNTdQNXl6ZjlWVThVaHM2WmI1amZPOVZUSF9CSjR4a1VlSXk5WEg3OHM1YXJsNHI2bUI2Q3JOQVFZdFBMQjE0MFJGdzlZd2lLczJ4Vm1JWG5yNF9WNWZZZU9qaFNzWkstMXJ3ZzUwaTllc1RoVkNKLWRORUFwTXNlRTB6UWdob3prRkYyNEtNU3RGUmpKNFM3dEJ1M0NidnN0U0IxX3lzc3R0UXY2dVp5a2VHblc0S0I5Y1ludXF1c3VaSUdtb0w2cV85emtuY09pZdIB7gFBVV95cUxNVlBYRURELVRXLWNIM184QXM1RWo1WHpxOW9EWmdNMGJwVjlKcGtpQkkxeVZSeVV2bDdKN294TnpEaU9mYXlnVFFDa01zWEwtU2V3TDZTV3FEdlVTZ1ZvRGtjOHI4UkxhUUN3M1FqU1pJQ08xbXFaYXJWbmZLT0o1d1dZY29jTlVzTmtoa20wLTVpemlJR1pHaTVWTUVuUDZvb3NqWjZhUXYzN1JSS282ZFo3VjFZUC1kd2huR1RHbm5TZVVsS0JOQVNjdTJLSlR3b0tsbDc4M3dmWi1Uc0tnTTN4NnVScW1kT1ZPTTF3?oc=5",
+      "title": "Elephant attack claims another life in Odisha's Sundargarh district, four dead over 5 days - The New Indian Express",
+      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPX1NSdFpSZ1g1UFc3b3BRYXg2N2hYb3UyQ1dpZlJLUkdrUi1hRXlrNDVWSGxaZVJ6LXNrOGNQZzgtRDduS1F3Q2J2SU1BMEhQYW9NTGZyNUVWbVNRRFBuRWtKeENvYVBELURlbXBuRTdMR2dHd3loVWJEV3dqRUYtMWR5ZXY5emdPeTNTVW45MmxZS1RDeUVwbnRpeGx4MnViczJoRHNSd1RzTThIc2xHUkRlZ0c0YjZqMXNZcFFqaV9QamFSeEdCTzl2N2VMXzhsYXl5NHZYU1RVMEo1QmUxdtIB7gFBVV95cUxPcjM2bERMbGFKSFpLam9vN0ROaldkNnhQaHhPaVNOTmdUWEF3dEhMUHQtcUhEOFRvM0tPM1BEZzNGMXFvZ1lleEZtU3BHNmZFcnBpdWpqR1RxcThKQnJkdHBRNURlSEd2U3pOUHRNMG4xbUpiZ2doOHNHNE4yYVZJc1JTTDV4YjhwR0FGbEJMUG9xeGdpSmRINTA0UGRxYTkyRVNOWnRkRGZjcDh5VmNTQWJvb3JVeXZMXzdYbk5BWnBUSTdoS2hOMWdFc0pTNkRRSTdfTXhjOFFJWmlackZzb1QzWGU2QW9fTnhFU0Zn?oc=5",
       "source": "The New Indian Express",
-      "date": "03 Dec 2026, 08:55 AM"
+      "date": "04 Dec 2026, 08:21 AM"
     },
     {
-      "title": "Gold Rate Today in Sundargarh 9th December, 2026 : 22 & 24 Carat, Todays Gold Price in Sundargarh - Business Today",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8xSFZJN0pSdzY4TGFxQ3FVdng4LUFudWhCSjVSQ0lZTGItT24xREIwZS04c3c3VDVSaUpDM201alNqcFlENUtIUDZybEM5VXdSUmtnaGphVTFueDIwbndMMHQ0Y1BFbjdLWVBIaW5GMy1FOVYwVlg0?oc=5",
-      "source": "Business Today",
-      "date": "09 Dec 2026, 04:15 AM"
+      "title": "NTPC Subsidiary Floats Tender for Solar Project in Odisha - Mercomindia.com",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNbDlXSENJMGhwT0ZJc3ptQzE2T0xqb3JoNFFWTUJlZXY5a2phN0kwMVN2dXdKQ2I5WTR6LWxnSlJZRXpzYmotVm5udERTRUEwTDE2VXpaY3hWNEgxMVc0T3hoZWdydW4tZE15RlNxX2k1RWVwUk9lYm9FemNIN1NEVVZpNkdmeEJnWURJQXFn?oc=5",
+      "source": "Mercomindia.com",
+      "date": "09 Dec 2026, 05:44 PM"
     },
     {
       "title": "NIT Rourkela Signs MoUs With NALCO, Canada’s UBC For Materials Research - Deccan Chronicle",
@@ -41,16 +41,16 @@ window.NEWS_DATA = {
       "date": "04 Dec 2026, 02:01 AM"
     },
     {
+      "title": "Odisha: NIT Raurkela’s FTBI Recognised as Eligible Incubator Under Textile Ministry’s Tex-RAMPS Scheme - OdishaPlus",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQaWxDNnozOVBjWTRCNEtDWndTc3NhanAzVjItbG5GWm1XbGZIZEl3Vnc5bzZMVE9sb0tsR3FLdXdMWWZQOEVVTV9MeG9lSWNsbndIcWIwOWtNSmVOZVZsYUxRaW1GMi1UUnlZZUNpcGxqMlN0UTJTaDB4eGI5dkM4WURDN3NOVVZMMGc?oc=5",
+      "source": "OdishaPlus",
+      "date": "09 Dec 2026, 06:40 PM"
+    },
+    {
       "title": "Woman teacher dies in road accident in Sundargarh - The Times of India",
       "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOekMyQ0xOdzByMk5wcVNIMnVjMFZHVjlBcDZiNVkzVndHLU9yUEl2YVVvVy1ZQXhxNlhwSXlrNHdpNUxiVEFxUjU1N254ZWNBS01NaWduU3h3bERBQ3QyUDRQMFpQcmZqRlhxT1lfbThhZmJHZkFuNmUxU1VBZDBabWVqZS02ZXI2XzdpVjZTUzU1WXJzVkxuWnBuZmpUOGc5eWs5UGZaWVBsQ0ttSTVBb2ZiT0pKakpvZ1hNNnEyX09aVUh6LWtz0gHMAUFVX3lxTE42dFQyUk4tVVBfdENRdVhMZXZudjd0Yk5PclExZmZFZWROQ2pCN0g3c1FqekZQMDkwWUJEeFd4U1lTbExtUFN3Tm5vWU5CRUczTUdWM0duTTNfVEpuZVhhN0ZFNXgwdmFhMjIwbjAwRXlYdTBEa0I5U012MXlZUlkxWkd2RDBUbjktRXFNZlY4ZkJIZ1A1RWxrckw0Y1dBWm1hWV82eVFtdnFtQVBKTGxpV1pkd0p2YnBzWXFxVlRxWTg3bHZGR3ZlR3dOUQ?oc=5",
       "source": "The Times of India",
       "date": "05 Dec 2026, 05:29 PM"
-    },
-    {
-      "title": "Tiger pugmarks found along Brahmani river in Odisha; 30 camera traps installed to track animal - Moneycontrol.com",
-      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQbjE1YVp5ZUtjYmdYWlRtS2pENVM5dDFwSF9BYURxaHNsUG9wcHJJNU4zV1ZTRFRDUEd4WXp3U0FsZkVOWS0wOW54WGx5OHVURU1kZlJXUjBQTDFiVVNTRVNKWFh6TGZqb2liSlBsU3lLOVJHTTFycVRzVU1tTHpHTlMzTDhPTkhTLVRsUE16eThueXI5dFljNXVyVnNuM1UwZ0VDXzh2UUx5NmkzajBad0RSMTVHbm0xSHNuMHVMY1dSM1ZMcGNQekVwampYd3RyemtxT2VuRDlqWHNpalIxWGxfZFExa3ZrN3ZXb9IB7AFBVV95cUxQbjE1YVp5ZUtjYmdYWlRtS2pENVM5dDFwSF9BYURxaHNsUG9wcHJJNU4zV1ZTRFRDUEd4WXp3U0FsZkVOWS0wOW54WGx5OHVURU1kZlJXUjBQTDFiVVNTRVNKWFh6TGZqb2liSlBsU3lLOVJHTTFycVRzVU1tTHpHTlMzTDhPTkhTLVRsUE16eThueXI5dFljNXVyVnNuM1UwZ0VDXzh2UUx5NmkzajBad0RSMTVHbm0xSHNuMHVMY1dSM1ZMcGNQekVwampYd3RyemtxT2VuRDlqWHNpalIxWGxfZFExa3ZrN3ZXbw?oc=5",
-      "source": "Moneycontrol.com",
-      "date": "09 Dec 2026, 11:36 AM"
     }
   ]
 };
